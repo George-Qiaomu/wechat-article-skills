@@ -1,0 +1,6 @@
+interface:
+  display_name: "飞书配图与公众号排版"
+  short_description: "每处三张配图候选，选择后写回飞书，并自动生成可复制到公众号的排版 HTML"
+  default_prompt: "用 $feishu-article-images 为这篇飞书文章制作配图候选：每处三张，等我选择后写回图片和图注，再自动生成公众号 HTML。"
+policy:
+  allow_implicit_invocation: true

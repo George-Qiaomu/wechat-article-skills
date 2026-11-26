@@ -1,0 +1,7 @@
+interface:
+  display_name: "飞书转公众号 HTML"
+  short_description: "把飞书文章转换成可复制并校验的公众号暖金排版 HTML"
+  brand_color: "#A8813C"
+  default_prompt: "Use $feishu-wechat-html to turn this Feishu article into a verified WeChat-ready HTML copy page."
+policy:
+  allow_implicit_invocation: true
